@@ -1,4 +1,4 @@
-﻿using ScottPlot;
+using ScottPlot;
 
 class Program
 {
@@ -23,7 +23,7 @@ class Program
             uu[i] = Math.Exp(-xx[i] * xx[i] / 2);
         }
 
-        var p = new Plot();
+        Plot p = new Plot();
         p.Add.Scatter(xx, uu).Label = "0";
 
         int shag = (int)(v / dt);
@@ -36,7 +36,7 @@ class Program
             uu2[0] = 0;
             uu2[n] = 0;
 
-            var t = uu;
+            double[] t = uu;
             uu = uu2;
             uu2 = t;
 
